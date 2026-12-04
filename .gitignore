@@ -1,0 +1,24 @@
+﻿.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.log
+
+uploads/*
+!uploads/.gitkeep
+
+outputs/*
+!outputs/.gitkeep
+
+# Local historical backups - keep on this computer, not in GitHub
+app_backup*.py
+app_before*.py
+app_old.py
+utils/claim_audit_backup.py
+
+# Accidental empty file
+/30

@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 600" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#080D14"/>
+      <stop offset="40%" stop-color="#080D14"/>
+      <stop offset="70%" stop-color="#0B121C"/>
+      <stop offset="100%" stop-color="#0F1724"/>
+    </linearGradient>
+
+    <!-- Deep Fade for Left Side Content Legibility -->
+    <linearGradient id="leftFadeMask" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#080D14" stop-opacity="1"/>
+      <stop offset="45%" stop-color="#080D14" stop-opacity="0.95"/>
+      <stop offset="65%" stop-color="#080D14" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#080D14" stop-opacity="0.1"/>
+    </linearGradient>
+
+    <!-- Cyan to Neon Blue Gradient -->
+    <linearGradient id="cyanBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+
+    <!-- Laser Scan Gradient -->
+    <linearGradient id="laserBeam" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Radial Sensor Wave -->
+    <radialGradient id="sensorWave" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.15"/>
+      <stop offset="70%" stop-color="#3B82F6" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Glow Filter -->
+    <filter id="neonBlur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Deep Base Background -->
+  <rect width="1920" height="600" fill="url(#bgGrad)"/>
+
+  <!-- Perspective 3D Forensic Grid (Right Half) -->
+  <g opacity="0.35">
+    <!-- Grid Horizon -->
+    <line x1="600" y1="420" x2="1920" y2="420" stroke="#263B52" stroke-width="1.5"/>
+    <line x1="650" y1="450" x2="1920" y2="450" stroke="#1E2E40" stroke-width="1.2"/>
+    <line x1="700" y1="490" x2="1920" y2="490" stroke="#1E2E40" stroke-width="1.2"/>
+    <line x1="750" y1="540" x2="1920" y2="540" stroke="#263B52" stroke-width="1.5"/>
+
+    <!-- Perspective Converging Floor Lines -->
+    <line x1="1350" y1="360" x2="800" y2="600" stroke="#1E2E40" stroke-width="1"/>
+    <line x1="1350" y1="360" x2="980" y2="600" stroke="#1E2E40" stroke-width="1"/>
+    <line x1="1350" y1="360" x2="1160" y2="600" stroke="#1E2E40" stroke-width="1"/>
+    <line x1="1350" y1="360" x2="1350" y2="600" stroke="#263B52" stroke-width="1.5"/>
+    <line x1="1350" y1="360" x2="1540" y2="600" stroke="#1E2E40" stroke-width="1"/>
+    <line x1="1350" y1="360" x2="1720" y2="600" stroke="#1E2E40" stroke-width="1"/>
+    <line x1="1350" y1="360" x2="1900" y2="600" stroke="#1E2E40" stroke-width="1"/>
+  </g>
+
+  <!-- Diagnostic Sensor Cones & Scanning Waves -->
+  <circle cx="1680" cy="410" r="140" fill="url(#sensorWave)"/>
+  <circle cx="1680" cy="410" r="90" fill="none" stroke="#38BDF8" stroke-width="0.8" stroke-dasharray="4,6" opacity="0.4"/>
+  <circle cx="1680" cy="410" r="140" fill="none" stroke="#3B82F6" stroke-width="1" stroke-dasharray="6,8" opacity="0.3"/>
+  <circle cx="1680" cy="410" r="190" fill="none" stroke="#38BDF8" stroke-width="0.6" stroke-dasharray="2,6" opacity="0.2"/>
+
+  <!-- Sensor Cones Front/Rear -->
+  <polygon points="1720,410 1920,340 1920,480" fill="url(#sensorWave)" opacity="0.6"/>
+  <polygon points="1060,400 880,330 880,470" fill="url(#sensorWave)" opacity="0.4"/>
+
+  <!-- Modern Aerodynamic Vehicle Silhouette (3/4 Side-Profile Wireframe) -->
+  <g transform="translate(1020, 200)" filter="url(#neonBlur)">
+    <!-- Main Chassis & Roof Profile -->
+    <path d="M 40 220
+             C 60 215, 80 180, 110 180
+             C 140 180, 155 210, 180 215
+             L 360 215
+             C 385 208, 400 178, 435 178
+             C 470 178, 485 208, 510 215
+             L 660 215
+             C 680 210, 700 195, 715 175
+             C 710 160, 680 150, 640 148
+             L 540 145
+             C 480 145, 420 100, 360 85
+             C 300 70, 220 70, 180 90
+             L 100 135
+             C 70 140, 45 155, 30 175
+             C 20 190, 25 215, 40 220 Z"
+          fill="#101923"
+          stroke="url(#cyanBlue)"
+          stroke-width="2.2"
+          opacity="0.85"/>
+
+    <!-- Greenhouse / Windows Structure -->
+    <path d="M 185 95
+             L 350 90
+             C 400 102, 450 135, 500 140
+             L 185 140 Z"
+          fill="#142131"
+          stroke="#38BDF8"
+          stroke-width="1.2"
+          opacity="0.6"/>
+
+    <!-- A-Pillar, B-Pillar, C-Pillar -->
+    <line x1="310" y1="90" x2="310" y2="140" stroke="#263B52" stroke-width="3"/>
+    <line x1="420" y1="108" x2="430" y2="140" stroke="#263B52" stroke-width="2.5"/>
+
+    <!-- Character Lines / Body Crease -->
+    <path d="M 35 175 C 100 170, 250 160, 520 160 C 580 160, 650 165, 705 175"
+          fill="none"
+          stroke="#38BDF8"
+          stroke-width="1.4"
+          opacity="0.75"/>
+    <path d="M 115 180 L 360 180" stroke="#3B82F6" stroke-width="1" opacity="0.5"/>
+    <path d="M 440 180 L 650 180" stroke="#3B82F6" stroke-width="1" opacity="0.5"/>
+
+    <!-- Front Wheel Assembly -->
+    <circle cx="660" cy="215" r="46" fill="#080D14" stroke="#263B52" stroke-width="2.5"/>
+    <circle cx="660" cy="215" r="32" fill="#142131" stroke="#38BDF8" stroke-width="1.5" stroke-dasharray="8,4"/>
+    <circle cx="660" cy="215" r="14" fill="#3B82F6" opacity="0.6"/>
+    <!-- Cyan Brake Caliper -->
+    <path d="M 640 195 A 25 25 0 0 1 655 185" stroke="#38BDF8" stroke-width="4" fill="none" stroke-linecap="round"/>
+
+    <!-- Rear Wheel Assembly -->
+    <circle cx="145" cy="215" r="46" fill="#080D14" stroke="#263B52" stroke-width="2.5"/>
+    <circle cx="145" cy="215" r="32" fill="#142131" stroke="#38BDF8" stroke-width="1.5" stroke-dasharray="8,4"/>
+    <circle cx="145" cy="215" r="14" fill="#3B82F6" opacity="0.6"/>
+    <!-- Cyan Brake Caliper -->
+    <path d="M 125 195 A 25 25 0 0 1 140 185" stroke="#38BDF8" stroke-width="4" fill="none" stroke-linecap="round"/>
+
+    <!-- LED Headlight Projector Signature -->
+    <path d="M 700 175 L 718 175" stroke="#38BDF8" stroke-width="4" stroke-linecap="round"/>
+    <polygon points="718,174 770,165 770,185" fill="url(#sensorWave)" opacity="0.7"/>
+
+    <!-- LED Taillight Signature -->
+    <path d="M 30 175 L 45 175" stroke="#F87171" stroke-width="3.5" stroke-linecap="round" opacity="0.85"/>
+
+    <!-- Side Mirror -->
+    <polygon points="495,138 520,135 525,142 500,144" fill="#142131" stroke="#38BDF8" stroke-width="1"/>
+
+    <!-- Forensic Target / Damage Scan Box Over Fender -->
+    <g transform="translate(560, 140)">
+      <rect x="0" y="0" width="130" height="75" fill="rgba(56, 189, 248, 0.06)" stroke="#38BDF8" stroke-width="1.2" stroke-dasharray="4,4"/>
+      <!-- Target Corner Brackets -->
+      <path d="M 0 12 L 0 0 L 12 0" fill="none" stroke="#38BDF8" stroke-width="2.5"/>
+      <path d="M 118 0 L 130 0 L 130 12" fill="none" stroke="#38BDF8" stroke-width="2.5"/>
+      <path d="M 0 63 L 0 75 L 12 75" fill="none" stroke="#38BDF8" stroke-width="2.5"/>
+      <path d="M 118 75 L 130 75 L 130 63" fill="none" stroke="#38BDF8" stroke-width="2.5"/>
+      <!-- Crosshair in scan box -->
+      <circle cx="65" cy="37" r="8" fill="none" stroke="#38BDF8" stroke-width="1"/>
+      <line x1="65" y1="23" x2="65" y2="51" stroke="#38BDF8" stroke-width="1"/>
+      <line x1="51" y1="37" x2="79" y2="37" stroke="#38BDF8" stroke-width="1"/>
+      <!-- Target Label -->
+      <text x="8" y="-6" fill="#38BDF8" font-family="'Inter', monospace" font-size="9" font-weight="600" letter-spacing="1">TARGET: FENDER_RH_01 [DENT_SCAN]</text>
+    </g>
+  </g>
+
+  <!-- Technical Telemetry & Forensic Annotations -->
+  <g fill="#64748B" font-family="'Inter', -apple-system, monospace" font-size="10" letter-spacing="1.2" opacity="0.65">
+    <text x="1100" y="80">SYS_DIAG: FORENSIC_OPTICAL_ENGINE // ACTIVE</text>
+    <text x="1100" y="100">LIDAR_FOV: 140° AZIMUTH • RESOLUTION: 0.02mm</text>
+    <text x="1100" y="120">YOLO_SEG: CARDD_V8N_SEG // CONFIDENCE_EVAL_READY</text>
+    <text x="1620" y="180">[CALIBRATION: MATRIX_OK]</text>
+    <text x="1620" y="200">[FPS: 60 • LATENCY: 24ms]</text>
+  </g>
+
+  <!-- Vertical Forensic Laser Scanner Beam (animated feel) -->
+  <line x1="1640" y1="120" x2="1640" y2="480" stroke="url(#laserBeam)" stroke-width="3" filter="url(#neonBlur)"/>
+  <circle cx="1640" cy="300" r="4" fill="#38BDF8" filter="url(#neonBlur)"/>
+
+  <!-- Full Height Gradient Overlay on Left Side to guarantee 100% crisp contrast for UI controls -->
+  <rect x="0" y="0" width="1200" height="600" fill="url(#leftFadeMask)"/>
+</svg>
