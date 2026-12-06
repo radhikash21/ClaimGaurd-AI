@@ -1,12 +1,3 @@
----
-title: ClaimGuard AI API
-emoji: 🛡️
-colorFrom: blue
-colorTo: indigo
-sdk: docker
-app_port: 7860
----
-
 <div align="center">
 
 <img src="assets/claimguard_logo.svg" alt="ClaimGuard AI logo" width="110" />
